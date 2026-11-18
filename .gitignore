@@ -1,10 +1,25 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Compiled class files
+*.class
 
-# Virtual environments
-.venv
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build directories
+build/
+out/
+target/
+bin/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
