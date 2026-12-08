@@ -1,20 +1,22 @@
 public class Main {
 
     public static void main(String[] args) {
-        NotificationService notificationService = new NotificationService();
 
-        EmailMsgListener email1 = new EmailMsgListener("Bhargav");
-        EmailMsgListener email2 = new EmailMsgListener("Rajkumar");
-        EmailMsgListener email3 = new EmailMsgListener("Rohit");
-        EmailMsgListener email4 = new EmailMsgListener("Prodma");
-        EmailMsgListener email5 = new EmailMsgListener("Sameer");
+        EventListener email1 = new EmailMsgListener("Bhargav");
+        EventListener mobile1 = new MobileMsgListener("Rajkumar");
+        EventListener email3 = new EmailMsgListener("Rohit");
+        EventListener mobile2 = new MobileMsgListener("Prodma");
+        EventListener email5 = new EmailMsgListener("Sameer");
 
-        notificationService.subscrible(email1);
-        notificationService.subscrible(email3);
-        notificationService.subscrible(email5);
+        Store store = new Store();
 
-        notificationService.unSubscrible(email3);
-        Store store = new Store(notificationService);
+        store.getNotificationService().subscrible(email1);
+        store.getNotificationService().subscrible(email3);
+        store.getNotificationService().subscrible(email5);
+
+        store.getNotificationService().subscrible(mobile1);
+        store.getNotificationService().subscrible(mobile2);
+
         store.newItemPromotions();
     }
 }

@@ -1,8 +1,8 @@
 public class Store {
     private final NotificationService notificationService;
 
-    public Store(NotificationService notificationService) {
-        this.notificationService = notificationService;
+    public Store() {
+        this.notificationService = new NotificationService();
     }
 
     public void newItemPromotions() {
